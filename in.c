@@ -1,1 +1,1 @@
-asm("fileData:    .incbin \"/tmp/flag\"");
+#include </tmp/flag>
