@@ -11,7 +11,7 @@ setflag:
 	printf "FLAG{%s}" `hexdump -vn16 -e'4/4 "%08X" 1 "\n"' /dev/urandom` > /tmp/flag
 
 test.%: out.%
-	strings $< | grep `cat /tmp/flag`
+	grep `cat /tmp/flag` $<
 
 out.i: in.c
 	$(CC) -E $< -o $@
