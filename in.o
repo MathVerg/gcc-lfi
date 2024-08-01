@@ -1,0 +1,4 @@
+TARGET(binary)
+INPUT("/tmp/flag")
+TARGET(elf64-x86-64)
+main = 0;
