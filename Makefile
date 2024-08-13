@@ -1,4 +1,5 @@
 .PHONY: all clean setflag test.%
+.SUFFIXES:
 
 CC := gcc
 LD := bfd
